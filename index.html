@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f2">
+  <title>Surat Kecil untuk Sayang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="gate" id="gate" aria-label="Amplop surat cinta">
+    <div class="gate-note">ada surat kecil buat kamu</div>
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope">
+        <div class="letter-peek">buat hari spesialmu ♡</div>
+        <div class="envelope-back"></div><div class="envelope-front"></div><div class="envelope-flap"></div>
+        <div class="envelope-address">Untuk <strong id="gate-name">sayangkuuu cintakuuu</strong></div>
+        <button class="seal" id="open-letter" aria-label="Buka surat cinta">♥</button>
+      </div>
+    </div>
+    <p class="gate-prompt">Ketuk segel hati untuk buka ✨</p>
+  </div>
+
+  <main id="celebration" hidden>
+    <header class="hero">
+      <span class="spark spark-one" aria-hidden="true">✦</span><span class="spark spark-two" aria-hidden="true">♡</span><span class="spark spark-three" aria-hidden="true">✧</span>
+      <div class="hero-inner">
+        <p class="handwritten hero-note">hari ini tentang kamu!</p>
+        <h1>Selamat Ulang<br> Tahun, <span id="hero-name">sayangkuuu cintakuuu</span>! <span class="cake-emoji">🎂</span></h1>
+        <p class="hero-date" id="hero-date">20 Desember 2026</p>
+        <div class="level-badge">✷ &nbsp;Level <span id="hero-age">21</span> unlocked!&nbsp; ✷</div>
+        <a class="scroll-hint" href="#reasons">Ada kejutan kecil di bawah <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-doodle" aria-hidden="true">♡</div>
+    </header>
+
+    <section class="reasons section-pad" id="reasons">
+      <div class="section-heading">
+        <span class="sticker">buat kamu 💌</span>
+        <h2>Alasan aku<br>sayang kamu</h2>
+        <p>Kalau satu saja belum cukup, ambil lagi ya.</p>
+      </div>
+      <div class="jar-area">
+        <div class="jar" aria-hidden="true"><div class="jar-lid"></div><div class="jar-glass"><span class="jar-heart">♡</span><span class="paper paper-a"></span><span class="paper paper-b"></span><span class="paper paper-c"></span><span class="jar-label">alasan<br>sayang</span></div></div>
+        <div class="reason-note" id="reason-note" aria-live="polite">Kamu bikin hari biasa terasa istimewa.</div>
+        <button class="pill-button" id="reason-button">Ambil satu alasan 💝</button>
+        <span class="reason-count" id="reason-count">1 / 6</span>
+      </div>
+    </section>
+
+    <section class="gallery section-pad" id="gallery">
+      <div class="section-heading gallery-heading">
+        <span class="sticker sticker-yellow">album kesayangan</span>
+        <h2>Galeri kenangan<br>kita</h2>
+        <p>Beberapa potongan kecil dari cerita favoritku.</p>
+      </div>
+      <div class="photo-board" id="photo-board"></div>
+      <p class="gallery-tip">Ganti bingkai ini dengan foto-foto kita di <code>config.js</code> 📸</p>
+    </section>
+
+    <section class="cake-section section-pad" id="cake-section">
+      <span class="sticker sticker-mint">waktunya bikin harapan</span>
+      <h2>Tiup lilinnya dulu!</h2>
+      <p class="cake-instruction" id="cake-instruction">Buat permohonan dulu, lalu ketuk lilinnya untuk meniup 🕯️</p>
+      <div class="cake-scene">
+        <div class="cake-plate"></div>
+        <div class="cake-tier cake-top"><span class="icing-drip"></span></div>
+        <div class="cake-tier cake-bottom"></div>
+        <div class="candle-row" id="candles" role="group" aria-label="Lilin ulang tahun"></div>
+      </div>
+      <button class="pill-button candle-button" id="blow-button">Aku sudah punya harapan ✨</button>
+      <p class="wish-message" id="wish-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="letter-section section-pad" id="letter">
+      <div class="letter-card">
+        <div class="letter-tape" aria-hidden="true"></div>
+        <span class="letter-flower" aria-hidden="true">✿</span>
+        <p class="handwritten letter-to">Untuk orang paling spesialku,</p>
+        <h2>Ada yang mau<br>aku bilang...</h2>
+        <p class="love-letter" id="love-letter"></p>
+        <p class="letter-sign handwritten">Selalu sayang kamu,<br>aku ♡</p>
+        <div class="letter-heart" aria-hidden="true">♥</div>
+      </div>
+      <p class="end-note handwritten">Semoga hari ini sehangat pelukanku ♡</p>
+    </section>
+  </main>
+
+  <button class="music-button" id="music-button" aria-label="Putar lagu" hidden><span class="vinyl" aria-hidden="true">♫</span><span id="music-label">Putar lagu</span></button>
+  <audio id="music" preload="none" loop></audio>
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
